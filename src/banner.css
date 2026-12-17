@@ -1,0 +1,42 @@
+.homeBanner.hero{height:auto;text-align:left;align-items:center;background:#142039}
+.homeBanner .heroimg{width:70%;height:100%;object-position:50% 20%}
+.homeBanner.hero:before{background:linear-gradient(90deg,transparent 42%,#142039 70%),linear-gradient(0deg,#081427f5,#081427aa 45%,#101c3214 90%)}
+.bannerLayout{display:grid;grid-template-columns:minmax(0,1fr) minmax(400px,40%);align-items:center;gap:4%;padding:42px 0}
+.homeBanner .heroText{padding:0 0 18px;align-self:end}
+.homeBanner h1{margin:0;max-width:none;font-size:clamp(48px,5.3vw,82px);line-height:1.08}
+.homeBanner .promise{font:400 clamp(21px,2.1vw,33px)/1.35 Georgia,serif;color:#fff;margin:12px 0 20px;text-wrap:balance}
+.homeBanner .since{color:#f3debb;font-size:clamp(16px,1.25vw,20px);line-height:1.5;display:flex;align-items:center;gap:14px;margin:0 0 24px}
+.since:before{content:"";width:42px;height:1px;background:#d6b47d}
+.googleBadge{width:148px;background:transparent;padding:0}
+.homeBanner form{border-top:4px solid #c29e65;padding:24px clamp(21px,2.2vw,34px) 26px;box-shadow:0 14px 36px #060f2040}
+.homeBanner form h2{font-size:32px;margin-bottom:17px}
+.homeBanner .pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
+.homeBanner form label,.homeBanner summary{font-size:13px;line-height:1.4;margin-bottom:12px}
+.homeBanner input,.homeBanner select,.homeBanner textarea{font-size:16px;padding:8px;min-height:40px}
+.homeBanner summary{display:list-item}
+.homeBanner form p{line-height:1.45;margin:0 0 14px}
+.homeBanner .button{width:100%;min-height:47px}
+.homeBanner output:empty{display:none}
+@media(max-width:900px){
+.homeBanner .heroimg{width:100%;height:min(77vw,570px);object-position:center top}
+.homeBanner.hero:before{background:linear-gradient(180deg,#0d172600 0,#09172abb min(34vw,244px),#142039 min(75vw,550px))}
+.bannerLayout{display:block;max-width:600px;padding:clamp(135px,32vw,242px) 0 32px}
+.homeBanner .heroText{padding:0 0 20px}
+.homeBanner h1{font-size:clamp(35px,9.4vw,56px)}
+.homeBanner .promise{font-size:clamp(19px,4.4vw,25px);margin:8px 0 12px}
+.homeBanner .since{font-size:15px;margin-bottom:14px;gap:8px}
+.since:before{width:24px}
+.googleBadge{width:116px}
+}
+@media(max-width:510px){.homeBanner .pair{grid-template-columns:1fr}.homeBanner form{padding:20px}.homeBanner form h2{font-size:28px}}
+aside .consultCard{padding:0;overflow:hidden;text-align:center;max-width:410px;margin-inline:auto}
+.consultCard img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center top}
+.consultCard>div{border-top:3px solid #ccaa72;padding:23px 20px 26px}
+.consultCard h2{font-size:27px;line-height:1.22;margin:0;text-wrap:balance}
+.consultCard .phone{font:22px/1.2 Georgia,serif;color:#f0d4a7;margin:15px 0 0}
+.consultCard .button{margin-top:19px}
+.homeBanner .heroimg{width:min(62%,1010px);object-fit:contain;object-position:top center;left:max(0px,calc(50% - 820px))}
+.homeBanner.hero:before{background:linear-gradient(90deg,transparent 50%,#142039 62%),linear-gradient(0deg,#111f37 0%,#111f37 38%,#111f37aa 55%,transparent 82%)}
+@media(max-width:900px){.homeBanner .heroimg{width:100%;left:0;object-position:center top}.homeBanner.hero:before{background:linear-gradient(180deg,transparent 0,#101e35ba 29vw,#142039 47vw)}}
+
+@media(min-width:901px){.homeBanner .bannerLayout{min-height:clamp(572px,43vw,690px)}}

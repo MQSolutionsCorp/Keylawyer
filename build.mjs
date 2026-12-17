@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto'
 import {build} from 'esbuild'
 import {minify} from 'html-minifier-terser'
 import fs from 'node:fs'
@@ -55,10 +56,11 @@ function schema(p){
  }else if(p.related.length)page.relatedLink=p.related.map(q=>url(q.path))
  return {'@context':'https://schema.org','@graph':graph}
 }
+const styleVersion=createHash('sha256').update(fs.readFileSync('dist/site.css')).digest('hex').slice(0,12)
 const audit=[]
 for(const p of pages){
  const u=url(p.path),image=url(p.image)
- const head='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+clean(p.title)+'</title><link rel="canonical" href="'+u+'"><link rel="stylesheet" href="/site.css"><link rel="icon" href="'+logo+'">'+Object.entries({description:p.desc,robots:'index,follow,max-image-preview:large','og:title':p.title,'og:description':p.desc,'og:site_name':'Juzkiw Law Firm','og:locale':'en_CA','og:type':p.type==='post'?'article':'website','og:url':u,'og:image':image,'twitter:card':'summary_large_image','twitter:title':p.title,'twitter:description':p.desc,'twitter:image':image}).map(([key,v])=>'<meta '+(key.startsWith('og:')?'property':'name')+'="'+key+'" content="'+clean(v)+'">').join('')+'<script type="application/ld+json">'+json(schema(p))+'</script><script defer src="/client.js"></script>'
+ const head='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+clean(p.title)+'</title><link rel="canonical" href="'+u+'"><link rel="stylesheet" href="/site.css?v='+styleVersion+'"><link rel="icon" href="'+logo+'">'+Object.entries({description:p.desc,robots:'index,follow,max-image-preview:large','og:title':p.title,'og:description':p.desc,'og:site_name':'Juzkiw Law Firm','og:locale':'en_CA','og:type':p.type==='post'?'article':'website','og:url':u,'og:image':image,'twitter:card':'summary_large_image','twitter:title':p.title,'twitter:description':p.desc,'twitter:image':image}).map(([key,v])=>'<meta '+(key.startsWith('og:')?'property':'name')+'="'+key+'" content="'+clean(v)+'">').join('')+'<script type="application/ld+json">'+json(schema(p))+'</script><script defer src="/client.js"></script>'
  const body=render(React.createElement(Site,{p}))
  const html=await minify('<!doctype html><html lang="en-CA"><head>'+head+'</head><body>'+body+'</body></html>',{collapseWhitespace:true,removeComments:true,removeRedundantAttributes:true,collapseBooleanAttributes:true,keepClosingSlash:false})
  write('dist'+p.path+'index.html',html)

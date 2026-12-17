@@ -32,7 +32,7 @@ for(const p of pages){
  for(const kind of ['WebPage','WebSite','LegalService',...(p.service?['Service']:p.type==='post'?['Article']:[])])check(graph.some(x=>[x['@type']].flat().includes(kind)),p.path+' '+kind)
  check(!/casino|indosatoto|js-cdn\.sbs|lb-hl-b|raja88|office.manager|elementor|wp-json|PoweLegal|\/au\/|The Quiet Drama of a Digital Table/i.test(s),p.path+' contamination')
  for(const a of $('a').toArray()){
-  const dest=$(a).attr('href')
+  const dest=$(a).attr('href')?.replace('/contact/#consultation','/contact/')
   if(dest?.startsWith('/')){check(byPath.has(dest),p.path+' -> '+dest);if(dest!==p.path)incoming.add(dest)}
   else check(/^(?:mailto:|tel:|#|https:\/\/maps\.app\.goo\.gl\/)/.test(dest),p.path+' external '+dest)
  }
