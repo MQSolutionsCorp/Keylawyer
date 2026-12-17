@@ -66,12 +66,12 @@ nav .drawerBrand,nav .legalLinks,nav:after{display:none}
  nav .drawerBrand img{display:block;width:100%}
  nav#navigation>*{flex-shrink:0}
  nav .legalLinks{display:flex;margin-top:15px;font-size:13px}
- nav:after{display:block;flex:1 0 220px;max-height:580px;margin:0 calc(-1 * var(--drawerPad));background-size:clamp(420px,62vh,620px);background-position:center;transform:translateX(-50%);opacity:.8}
+ nav:after{display:block;flex:1 0 calc(var(--starSize) * .76);max-height:580px;margin:0 calc(-1 * var(--drawerPad));--starSize:clamp(420px,62vh,620px);background-size:var(--starSize);background-position:calc(var(--starSize) * -.5) center;opacity:.8}
 }
 @media(max-width:760px){
  footer:before{background-size:360px;background-position:right -180px top -46px;mask-image:linear-gradient(to left,#000,transparent 40%)}
  nav#navigation{--drawerPad:20px;padding-inline:var(--drawerPad)}
- nav:after{background-size:min(135vw,490px)}
+ nav:after{--starSize:min(135vw,490px)}
  .fine .legalLinks{width:100%;justify-content:center}
 }
 
@@ -102,5 +102,5 @@ nav .drawerBrand,nav .legalLinks,nav:after{display:none}
  nav#navigation .drawerfoot{margin-top:10px;padding-top:10px}
  nav .legalLinks{margin-top:4px}
  nav .legalLinks a{padding:10px 0}
- nav:after{flex-basis:clamp(235px,30vh,360px)}
+
 }
