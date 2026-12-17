@@ -35,11 +35,21 @@ aside .consultCard{padding:0;overflow:hidden;text-align:center;max-width:410px;m
 .consultCard h2{font-size:27px;line-height:1.22;margin:0;text-wrap:balance}
 .consultCard .phone{font:22px/1.2 Georgia,serif;color:#f0d4a7;margin:15px 0 0}
 .consultCard .button{margin-top:19px}
-.homeBanner .heroimg{width:min(62%,1010px);object-fit:contain;object-position:top center;left:max(0px,calc(50% - 820px))}
-.homeBanner.hero:before{background:linear-gradient(90deg,transparent 50%,#142039 62%),linear-gradient(0deg,#111f37 0%,#111f37 38%,#111f37aa 55%,transparent 82%)}
+.homeBanner .heroimg{object-fit:contain;object-position:top center}
+@media(min-width:901px){
+ .bar .wide,.homeBanner .bannerLayout{width:min(90%,1500px)}
+ .homeBanner .bannerLayout{grid-template-columns:minmax(0,1fr) clamp(395px,32vw,526px);gap:5%;padding-block:clamp(42px,4vw,80px)}
+ .homeBanner .heroText{text-align:center;padding-bottom:0}
+ .homeBanner .since{justify-content:center}
+ .since:after{content:"";width:42px;height:1px;background:#d6b47d}
+ .homeBanner .heroimg{width:min(64%,1370px);height:auto;max-width:none;left:max(0px,calc(50% - 1060px));top:0;mask-image:linear-gradient(to right,transparent 0%,#000 12%,#000 82%,transparent 100%),linear-gradient(to bottom,#000 0%,#000 32%,transparent 68%);mask-composite:intersect}
+ .homeBanner.hero:before{background:linear-gradient(180deg,transparent 28%,#14203938 43%,#142039 72%)}
+ .homeBanner h1{font-size:clamp(46px,5.2vw,82px)}
+ .homeBanner .promise{font-size:clamp(20px,2vw,32px)}
+}
 @media(max-width:900px){.homeBanner .heroimg{width:100%;left:0;object-position:center top}.homeBanner.hero:before{background:linear-gradient(180deg,transparent 0,#101e35ba 29vw,#142039 47vw)}}
 
-@media(min-width:901px){.homeBanner .bannerLayout{min-height:clamp(572px,43vw,690px)}}
+@media(min-width:901px){.homeBanner .bannerLayout{min-height:clamp(580px,42vw,825px)}}
 
 .googleBadge{display:block;margin-inline:auto}
 .legalLinks{display:inline-flex;align-items:center;gap:14px;white-space:nowrap}
@@ -47,24 +57,27 @@ aside .consultCard{padding:0;overflow:hidden;text-align:center;max-width:410px;m
 .legalLinks a{flex:none}
 .fine .legalLinks a{margin:0}
 footer{position:relative;isolation:isolate;overflow:hidden}
-footer:before,nav:after{content:"";pointer-events:none;background:url("/wp-content/uploads/2024/06/icon.png") no-repeat}
-footer:before{position:absolute;inset:0;z-index:-1;background-size:380px;background-position:-190px 54%;opacity:.5}
-nav .legalLinks,nav:after{display:none}
+footer:before,nav:after{content:"";pointer-events:none;background:url("/wp-content/uploads/2026/12/juzkiw-star.webp") no-repeat}
+footer:before{position:absolute;inset:0;z-index:-1;background-size:560px;background-position:-280px center;opacity:.8;mask-image:linear-gradient(to right,#000 0%,#0003 12%,transparent 25%)}
+nav .drawerBrand,nav .legalLinks,nav:after{display:none}
 @media(max-width:1199px){
- nav#navigation{overflow-x:hidden;display:flex;flex-direction:column;padding-bottom:0}
+ nav#navigation{overflow-x:hidden;display:flex;flex-direction:column;padding:22px 32px 0;--drawerPad:32px}
+ nav .drawerBrand{display:block;flex:none;width:min(185px,75%);padding:0;margin:0 0 18px}
+ nav .drawerBrand img{display:block;width:100%}
  nav#navigation>*{flex-shrink:0}
  nav .legalLinks{display:flex;margin-top:15px;font-size:13px}
- nav:after{display:block;flex:1 0 155px;max-height:310px;margin:0 -35px;background-size:contain;background-position:center;transform:translateX(50%);opacity:.5}
+ nav:after{display:block;flex:1 0 220px;max-height:580px;margin:0 calc(-1 * var(--drawerPad));background-size:clamp(420px,62vh,620px);background-position:center;transform:translateX(-50%);opacity:.8}
 }
 @media(max-width:760px){
- footer:before{background-size:240px;background-position:right -120px top -20px}
- nav:after{max-height:245px}
+ footer:before{background-size:360px;background-position:right -180px top -46px;mask-image:linear-gradient(to left,#000,transparent 40%)}
+ nav#navigation{--drawerPad:20px;padding-inline:var(--drawerPad)}
+ nav:after{background-size:min(135vw,490px)}
  .fine .legalLinks{width:100%;justify-content:center}
 }
 
-.calendarPanel{margin:40px auto;width:min(94%,820px);text-align:center}
+.calendarPanel{margin:clamp(22px,3.2vw,52px) auto;width:min(94%,820px);text-align:center}
 .calendarPanel iframe{border:0;width:100%;display:block}
-.calendarPanel p{font-size:14px}
+.calendarPanel p{font-size:14px;margin:16px auto 0;line-height:1.6;text-wrap:balance}
 .calendarPanel a{text-decoration:underline;white-space:nowrap}
 .careBand{background:#162439;color:white;border-bottom:1px solid #ffffff38}
 .careBand .wrap{display:flex;align-items:center;justify-content:center;gap:7%;padding:50px 0}
@@ -82,4 +95,12 @@ nav .legalLinks,nav:after{display:none}
  .bar a:nth-child(2){grid-column:1/-1;grid-row:2;min-height:26px}
  .bar a:last-child{border:0}
  .bar .bookNow,.bar a:last-child{min-height:36px}
+}
+@media(max-width:1199px){
+ nav#navigation>ul>li>a{padding-block:9px}
+ nav#navigation .mobileSearch{margin:14px 0 6px}
+ nav#navigation .drawerfoot{margin-top:10px;padding-top:10px}
+ nav .legalLinks{margin-top:4px}
+ nav .legalLinks a{padding:10px 0}
+ nav:after{flex-basis:clamp(235px,30vh,360px)}
 }
