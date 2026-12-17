@@ -126,3 +126,10 @@ if(form){
   finally{submit.disabled=false}
  }
 }
+
+const calendar=document.getElementById('consultCalendar')
+if(calendar)window.addEventListener('message',event=>{
+ if(event.origin!=='https://www.keybusinesslaw.com'||event.source!==calendar.contentWindow||event.data?.type!=='booking-height')return
+ const h=event.data.height
+ if(Number.isInteger(h)&&h>0&&h<=5000)calendar.height=String(h+8)
+})

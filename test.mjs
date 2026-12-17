@@ -72,3 +72,12 @@ const summary={pages:pages.length,sitemapSources:data('inventory').length,redire
 fs.writeFileSync('reports/audit.json',JSON.stringify(summary,null,2))
 console.log({...summary,failures:summary.failures.slice(0,10),missing:missing.map(x=>[x[0],x[1].length]).slice(0,20),zh:zh.length})
 if(failures.length||orphan.length)process.exitCode=1
+
+const intake=load(fs.readFileSync('dist/client-intake-form/index.html','utf8'))
+assert.equal(intake('main iframe').length,1)
+assert.equal(intake('main iframe').attr('src'),'https://www.keybusinesslaw.com/contact?view=keylawyer')
+assert.equal(intake('main form').length,0)
+assert.equal(intake('.careBand img').length,1)
+assert.equal(intake('.legalLinks a').length,4)
+assert.equal(intake('.bar a:first-child').attr('href'),'/client-intake-form/')
+assert.equal(intake('#booking').length,1)

@@ -56,7 +56,7 @@ export function validate(body){
 }
 export const server=http.createServer(async(req,res)=>{
  const send=(status,body='')=>{res.statusCode=status;res.end(body)}
- res.setHeader('Content-Security-Policy',"default-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; script-src 'self'; style-src 'self'; img-src 'self'")
+ res.setHeader('Content-Security-Policy',"default-src 'self'; frame-src https://www.keybusinesslaw.com; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; script-src 'self'; style-src 'self'; img-src 'self'")
  res.setHeader('X-Content-Type-Options','nosniff')
  res.setHeader('Referrer-Policy','strict-origin-when-cross-origin')
  res.setHeader('Cache-Control','no-store')

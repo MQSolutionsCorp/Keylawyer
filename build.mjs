@@ -9,7 +9,7 @@ import {load} from 'cheerio'
 const write=(path,body)=>{fs.mkdirSync(path.slice(0,path.lastIndexOf('/')),{recursive:true});fs.writeFileSync(path,body)}
 await build({entryPoints:['src/site.jsx'],outfile:'src/view.generated.mjs',format:'esm',platform:'node',bundle:true,packages:'external',external:['./content.mjs']})
 const {Site}=await import('./src/view.generated.mjs')
-await build({entryPoints:['src/site.css','src/client.js'],outdir:'dist',bundle:true,minify:true,legalComments:'none'})
+await build({entryPoints:['src/site.css','src/client.js'],outdir:'dist',external:['/wp-content/*'],bundle:true,minify:true,legalComments:'none'})
 const url=path=>base+path,ref=id=>({'@id':id}),org=base+'/#organization',website=base+'/#website'
 const clean=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 const json=data=>JSON.stringify(data).replaceAll('<','\\u003c')

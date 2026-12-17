@@ -27,7 +27,7 @@ for(const [file,hash] of Object.entries(hashes)){
  let s=read('dist/'+file)
  if(file.endsWith('.html')){
  const contact=file==="index.html"||file==="contact/index.html"
- if(contact){
+ if(contact||file==="client-intake-form/index.html"){
    assert(s.includes('src="/client.js"'))
    s=s.replace('src="/client.js"','src="/'+version+'"')
  }
