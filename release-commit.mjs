@@ -7,7 +7,7 @@ assert.equal(git('status','--porcelain'),'','Commit source before release')
 const source=git('rev-parse','HEAD')
 const ref='refs/heads/production'
 const parent=git('for-each-ref','--format=%(objectname)',ref)||git('for-each-ref','--format=%(objectname)','refs/remotes/origin/production')
-const expected=Object.keys(JSON.parse(fs.readFileSync('reports/production-check.json')).hashes).concat('.htaccess').sort()
+const expected=Object.keys(JSON.parse(fs.readFileSync('reports/production-check.json')).hashes).concat('.htaccess',fs.readFileSync('reports/contact-script.txt','utf8')).sort()
 const files=fs.readdirSync('public',{recursive:true}).filter(f=>fs.lstatSync('public/'+f).isFile()).map(f=>f.replaceAll('\\','/')).sort()
 assert.deepEqual(files,expected)
 assert(files.every(f=>!f.endsWith('.php')&&!f.startsWith('.git')))

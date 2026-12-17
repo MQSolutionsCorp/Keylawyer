@@ -15,6 +15,11 @@ for(const [from,to] of Object.entries(aliases)){
 }
 for(const u of excluded)assert(records.some(r=>r.path===aliases[new URL(u).pathname]))
 function writeAsset(file){fs.mkdirSync(dir+file.slice(0,file.lastIndexOf('/')),{recursive:true});fs.copyFileSync('dist/'+file,dir+file)}
+const script=fs.readFileSync('dist/client.js')
+const version='contact-'+createHash('sha256').update(script).digest('hex').slice(0,16)+'.js'
+fs.mkdirSync(dir,{recursive:true})
+fs.writeFileSync(dir+version,script)
+fs.writeFileSync('reports/contact-script.txt',version)
 let forms=0
 for(const [file,hash] of Object.entries(hashes)){
  assert.equal(createHash('sha256').update(fs.readFileSync('dist/'+file)).digest('hex'),hash)
@@ -22,6 +27,10 @@ for(const [file,hash] of Object.entries(hashes)){
  let s=read('dist/'+file)
  if(file.endsWith('.html')){
  const contact=file==="index.html"||file==="contact/index.html"
+ if(contact){
+   assert(s.includes('src="/client.js"'))
+   s=s.replace('src="/client.js"','src="/'+version+'"')
+ }
  if(!contact)s=s.replace(/<form id="lead"[^>]*>.*?<\/form>/gs,()=>{forms++;return '<div><h3>Request a consultation</h3><p>Please call or email us to arrange a time. Leave confidential details out of your first email.</p><a class="button" href="tel:+14162212221">Call (416) 221-2221</a> <a class="button" href="mailto:info@keylaw.com">Email our office</a></div>'})
  const $=load(s),canonical=base+'/'+file.replace(/index\.html$/,'')
  assert.equal($('link[rel=canonical]').attr('href'),canonical)
