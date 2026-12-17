@@ -1,0 +1,355 @@
+{
+  "path": "/express-entry/",
+  "hero": "01d09951997ce0d8.jpg",
+  "blocks": [
+    [
+      "img",
+      "01d09951997ce0d8.jpg",
+      "Express-Entry.jpg"
+    ],
+    [
+      "h2",
+      "Express Entry in Canada",
+      ""
+    ],
+    [
+      "p",
+      "Canadian Government Launched an Electronic Immigration System in January 2015 which offers Express Entry to Skilled and Qualified Immigrants in Canada. Immigrants who wish to obtain Permanent Residency can apply under the Express Entry Program",
+      ""
+    ],
+    [
+      "p",
+      "Each Year Thousands of immigrants apply for Permanent Residency. The Canadian Government has provided a path to skilled workers to help stay in Canada and boost the economic growth of the country. The Citizenship and Immigration Canada (CIC) select skilled and qualified immigrants under Federal Economic Immigration Programs such as:",
+      ""
+    ],
+    [
+      "li",
+      "Federal Skilled Worker Program (FSWP)",
+      ""
+    ],
+    [
+      "li",
+      "Federal Skilled Trades Program (FSTP)",
+      ""
+    ],
+    [
+      "li",
+      "The Canadian Experience Class (CEC)",
+      ""
+    ],
+    [
+      "h2",
+      "Federal Skilled Worker",
+      ""
+    ],
+    [
+      "h4",
+      "Work experience:",
+      ""
+    ],
+    [
+      "li",
+      "at least one year (1,560 hours total / 30 hours per week), continuous full-time or an equal amount in part-time,",
+      ""
+    ],
+    [
+      "li",
+      "paid work (volunteer work, unpaid internships do not count),in the same job,",
+      ""
+    ],
+    [
+      "li",
+      "within the last 10 years, and",
+      ""
+    ],
+    [
+      "li",
+      "at skill type 0, or skill levels A or B of the 2011 NOC",
+      ""
+    ],
+    [
+      "h4",
+      "Language ability:",
+      ""
+    ],
+    [
+      "li",
+      "meet the minimum language level of Canadian Language Benchmark (CLB) 7, and",
+      ""
+    ],
+    [
+      "li",
+      "take a language test approved by Citizenship and Immigration Canada (CIC) that shows you meet the level for speaking, listening, reading and writing.",
+      ""
+    ],
+    [
+      "h4",
+      "Education:",
+      ""
+    ],
+    [
+      "li",
+      "a Canadian secondary (high school) or post-secondary certificate, diploma or degree,",
+      ""
+    ],
+    [
+      "li",
+      "OR",
+      ""
+    ],
+    [
+      "li",
+      "a completed foreign credential, and",
+      ""
+    ],
+    [
+      "li",
+      "an Educational Credential Assessment (ECA) report from an agency approved by CIC. [The report must show your foreign education is equal to a completed Canadian secondary (high school) or post-secondary certificate, diploma, or degree.]",
+      ""
+    ],
+    [
+      "h4",
+      "Six selection factors:",
+      ""
+    ],
+    [
+      "p",
+      "A 100-point grid used to assess federal skilled workers. This means you earn points for how well you do in each of the six factors. The current pass mark is 67 points.",
+      ""
+    ],
+    [
+      "li",
+      "your skills in English and/or French (Canada’s two official languages),",
+      ""
+    ],
+    [
+      "li",
+      "your education,",
+      ""
+    ],
+    [
+      "li",
+      "your work experience,",
+      ""
+    ],
+    [
+      "li",
+      "your age,",
+      ""
+    ],
+    [
+      "li",
+      "whether you have a valid job offer, and",
+      ""
+    ],
+    [
+      "li",
+      "your adaptability (how well you are likely to settle here).",
+      ""
+    ],
+    [
+      "h2",
+      "Federal Skilled Trades",
+      ""
+    ],
+    [
+      "h4",
+      "Eligibility:",
+      ""
+    ],
+    [
+      "li",
+      "plan to live outside the province of Quebec (Note: The province of Quebec selects its own skilled workers. If you plan on living in Quebec, see Quebec-selected skilled workers for more information),",
+      ""
+    ],
+    [
+      "li",
+      "meet the required levels in English or French for each language ability (speaking, reading, writing, and listening),i: meet the minimum language level of Canadian Language Benchmark (CLB) 5 for speaking and listening, and Canadian Language Benchmark (CLB) 4 for reading and writing, andii: take a language test approved by Citizenship and Immigration Canada (CIC) that shows you meet the level for speaking, listening, reading and writing.",
+      ""
+    ],
+    [
+      "li",
+      "have at least two years of full-time work experience (or an equal amount of part-time work experience) in a skilled trade within the five years before you apply,",
+      ""
+    ],
+    [
+      "li",
+      "meet the job requirements for that skilled trade as set out in the National Occupational Classification (NOC), except for needing a certificate of qualification, and",
+      ""
+    ],
+    [
+      "li",
+      "have an offer of full-time employment for a total period of at least one year or a certificate of qualification in that skilled trade",
+      ""
+    ],
+    [
+      "h2",
+      "Canadian Experience Class",
+      ""
+    ],
+    [
+      "h4",
+      "Eligibility:",
+      ""
+    ],
+    [
+      "li",
+      "have at least 12 months of full-time (or an equal amount in part-time) skilled work experience in Canada in the three years before you apply,",
+      ""
+    ],
+    [
+      "li",
+      "have gained your experience in Canada with the proper authorization,",
+      ""
+    ],
+    [
+      "li",
+      "meet the required language levels needed for your job for each language ability (speaking, reading, writing, and listening),",
+      ""
+    ],
+    [
+      "li",
+      "plan to live outside the province of Quebec.",
+      ""
+    ],
+    [
+      "li",
+      "Self-employment and work experience gained while you were a full-time student (for example, on a co-op work term) do not count under this program.",
+      ""
+    ],
+    [
+      "li",
+      "To be considered for the Canadian Experience Class, you need to have",
+      ""
+    ],
+    [
+      "p",
+      "Canadian skilled work experience within three years of applying. According to the Canadian National Occupational Classification (NOC), skilled work experience means:i. Managerial jobs (NOC skill level 0)ii. Professional jobs (NOC skill type A)iii. Technical jobs and skilled trades (NOC skill type B)",
+      ""
+    ],
+    [
+      "li",
+      "Your experience must be at least 12 months of full-time (30 hours of paid work per week or more) or an equal amount in part-time hours.",
+      ""
+    ],
+    [
+      "li",
+      "There is no education requirement for the Canadian Experience Class.",
+      ""
+    ],
+    [
+      "h4",
+      "Language ability:",
+      ""
+    ],
+    [
+      "li",
+      "meet the minimum language level of Canadian Language Benchmark (CLB) 7 for NOC 0 or A jobs OR Canadian Language Benchmark (CLB) 5 for NOC B jobs, and",
+      ""
+    ],
+    [
+      "li",
+      "take a language test approved by Citizenship and Immigration Canada (CIC) that shows you meet the level for speaking, listening, reading, and writing.",
+      ""
+    ],
+    [
+      "h3",
+      "How Express Entry Works?",
+      ""
+    ],
+    [
+      "li",
+      "Interested Candidates fill out the Express Entry form online",
+      ""
+    ],
+    [
+      "li",
+      "The Government sends invites to the successful Candidates to apply for Permanent Residency. This process usually takes around 4-6 months",
+      ""
+    ],
+    [
+      "li",
+      "Candidate receive an ITA (Invitation to Apply)",
+      ""
+    ],
+    [
+      "h3",
+      "Who Can Apply for Express Entry?",
+      ""
+    ],
+    [
+      "p",
+      "Applying for Express Entry is not an easy process as there are certain criteria that need to be followed like required documents, proof of funds, a valid job offer with the required length of experience. For more information on which documents need to submit, please call at (416) 221-2221 for a free consultation or visit Juzkiw Law – 4750 Yonge Street, Unit 346, Toronto Ontario M2N OJ6",
+      ""
+    ],
+    [
+      "p",
+      "Let us help you!"
+    ],
+    [
+      "h2",
+      "Free Consultation",
+      ""
+    ],
+    [
+      "img",
+      "c243f474b074d57c.png",
+      ""
+    ],
+    [
+      "h4",
+      "Get Free Advice For This Case",
+      ""
+    ],
+    [
+      "h3",
+      "416-221-2221",
+      ""
+    ],
+    [
+      "p",
+      "call us 24/7",
+      ""
+    ],
+    [
+      "a",
+      "contact us today!",
+      "https://www.keylawyer.com/contact/"
+    ],
+    [
+      "h3",
+      "Practice Areas",
+      ""
+    ],
+    [
+      "li",
+      "REAL ESTATE LAW",
+      ""
+    ],
+    [
+      "li",
+      "DOMESTIC VIOLENCE",
+      ""
+    ],
+    [
+      "li",
+      "JUVENILE CRIMES",
+      ""
+    ],
+    [
+      "li",
+      "INSURANCE LAW",
+      ""
+    ],
+    [
+      "li",
+      "HEALTH CARE LAW",
+      ""
+    ],
+    [
+      "li",
+      "CAR ACCIDENTS",
+      ""
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "path": "/our-team/jessica-tong/",
+  "hero": "c33c6d3baea5bda3.png",
+  "blocks": [
+    [
+      "img",
+      "c33c6d3baea5bda3.png",
+      ""
+    ],
+    [
+      "h4",
+      "lawyer INFORMATION:",
+      ""
+    ],
+    [
+      "li",
+      "Name: Jessica Tong",
+      ""
+    ],
+    [
+      "li",
+      "Phone: (416) 221-2221",
+      ""
+    ],
+    [
+      "li",
+      "Mail: [email protected]",
+      ""
+    ],
+    [
+      "li",
+      "Work Position: Office Manager",
+      ""
+    ],
+    [
+      "h3",
+      "biogrraphy & introduce",
+      ""
+    ],
+    [
+      "p",
+      "If words like “legal service” or “law” or “litigation” overwhelm and intimidate you, Jessica is there to help. As our office manager, she has great knowledge about the type of law practiced at Juzkiw Law in addition to possessing outstanding interpersonal and customer service skills. You just need to reach her and Jessica will work directly and promptly with you to help schedule a consultation with our talented legal counsel while guiding you with understanding and compassion.",
+      ""
+    ]
+  ]
+}

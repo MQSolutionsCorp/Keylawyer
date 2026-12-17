@@ -1,0 +1,20 @@
+{
+  "name": "key-lawyer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "test": "node test.mjs",
+    "release": "node build.mjs && node test.mjs && node package-host.mjs && node publish.mjs"
+  },
+  "dependencies": {
+    "cheerio": "1.1.2",
+    "esbuild": "0.28.2",
+    "google-auth-library": "11.4.1",
+    "html-minifier-terser": "7.2.0",
+    "nodemailer": "10.6.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

@@ -1,0 +1,585 @@
+{
+  "path": "/sexual-assault/",
+  "hero": "8906f81c85d6bc03.png",
+  "blocks": [
+    [
+      "img",
+      "8906f81c85d6bc03.png",
+      "Sexual Assault"
+    ],
+    [
+      "h2",
+      "Sexual Assault",
+      ""
+    ],
+    [
+      "p",
+      "Under Canada’s Criminal Code R.S.C., 1985, c. C-46, sexual assault and related offences are taken very seriously. Charges involving sexual interference, sexual exploitation, or sexual assault can lead to lengthy imprisonment, strict probation, and lifelong consequences such as being listed in the Sex Offender Registry.",
+      ""
+    ],
+    [
+      "p",
+      "If you or someone you know is facing such charges, it’s essential to consult an experienced sexual assault defense lawyer immediately. At Juzkiw Law Firm, our team provides aggressive legal defense strategies to protect your rights, reputation, and freedom.",
+      ""
+    ],
+    [
+      "h3",
+      "Types of Sexual Assault Offences in Canada",
+      ""
+    ],
+    [
+      "h4",
+      "1. Sexual Interference",
+      ""
+    ],
+    [
+      "p",
+      "This involves touching (directly or indirectly) any part of a person under 16 years old for a sexual purpose.",
+      ""
+    ],
+    [
+      "p",
+      "Penalty:",
+      ""
+    ],
+    [
+      "p",
+      "Indictment:"
+    ],
+    [
+      "p",
+      "1–14 years imprisonment"
+    ],
+    [
+      "p",
+      "Summary Conviction:"
+    ],
+    [
+      "p",
+      "90 days–2 years less a day imprisonment"
+    ],
+    [
+      "h4",
+      "2. Invitation to Sexual Touching",
+      ""
+    ],
+    [
+      "p",
+      "This occurs when a person invites or encourages a child under 16 years old to engage in sexual contact.",
+      ""
+    ],
+    [
+      "p",
+      "Penalty:",
+      ""
+    ],
+    [
+      "p",
+      "Indictment:"
+    ],
+    [
+      "p",
+      "1–14 years imprisonment"
+    ],
+    [
+      "p",
+      "Summary Conviction:"
+    ],
+    [
+      "p",
+      "90 days–2 years less a day imprisonment"
+    ],
+    [
+      "h4",
+      "3. Sexual Exploitation",
+      ""
+    ],
+    [
+      "p",
+      "This involves a person in a position of trust or authority engaging in or encouraging sexual contact with someone aged 16–17 years.",
+      ""
+    ],
+    [
+      "p",
+      "Penalty:",
+      ""
+    ],
+    [
+      "p",
+      "Indictment:"
+    ],
+    [
+      "p",
+      "1–14 years imprisonment"
+    ],
+    [
+      "p",
+      "Summary Conviction:"
+    ],
+    [
+      "p",
+      "90 days–2 years less a day imprisonment"
+    ],
+    [
+      "p",
+      "Judges may infer exploitation based on:",
+      ""
+    ],
+    [
+      "p",
+      "Age and maturity differences"
+    ],
+    [
+      "p",
+      "The nature and evolution of the relationship"
+    ],
+    [
+      "p",
+      "The degree of control or influence"
+    ],
+    [
+      "h4",
+      "4. Sexual Exploitation of a Person with a Disability",
+      ""
+    ],
+    [
+      "p",
+      "Occurs when the victim has a mental or physical disability.",
+      ""
+    ],
+    [
+      "p",
+      "Penalty:",
+      ""
+    ],
+    [
+      "p",
+      "Indictment:"
+    ],
+    [
+      "p",
+      "Up to 5 years imprisonment"
+    ],
+    [
+      "p",
+      "Summary Conviction:"
+    ],
+    [
+      "p",
+      "Fine up to $5,000 or 2 years less a day imprisonment"
+    ],
+    [
+      "h4",
+      "5. Sexual Assault",
+      ""
+    ],
+    [
+      "p",
+      "A sexual assault occurs when an individual applies force or threatens to apply force of a sexual nature without consent.",
+      ""
+    ],
+    [
+      "p",
+      "Punishment:",
+      ""
+    ],
+    [
+      "p",
+      "Indictment:"
+    ],
+    [
+      "p",
+      "1–10 years imprisonment (up to 14 years if the victim is under 16)"
+    ],
+    [
+      "p",
+      "Summary Conviction:"
+    ],
+    [
+      "p",
+      "6 months–2 years less a day"
+    ],
+    [
+      "h4",
+      "6. Sexual Assault with a Weapon or Causing Bodily Harm",
+      ""
+    ],
+    [
+      "p",
+      "When sexual assault involves a weapon, threat, or injury to the victim or others.",
+      ""
+    ],
+    [
+      "p",
+      "Penalty:",
+      ""
+    ],
+    [
+      "p",
+      "Up to"
+    ],
+    [
+      "p",
+      "life imprisonment"
+    ],
+    [
+      "p",
+      "(if the victim is under 16 or a firearm is involved)"
+    ],
+    [
+      "p",
+      "Minimum sentences from"
+    ],
+    [
+      "p",
+      "4 to 7 years"
+    ],
+    [
+      "p",
+      ", depending on the circumstance"
+    ],
+    [
+      "h4",
+      "7. Aggravated Sexual Assault",
+      ""
+    ],
+    [
+      "p",
+      "When a sexual assault causes wounding, disfigurement, or endangers life.",
+      ""
+    ],
+    [
+      "p",
+      "Penalty:",
+      ""
+    ],
+    [
+      "p",
+      "Imprisonment for life"
+    ],
+    [
+      "p",
+      "Minimum:"
+    ],
+    [
+      "p",
+      "4–7 years, depending on the use of a firearm or the victim’s age"
+    ],
+    [
+      "h3",
+      "Consent and Sexual Assault Law",
+      ""
+    ],
+    [
+      "p",
+      "Consent is a critical factor in all sexual assault cases. The Criminal Code defines consent as the voluntary agreement of the complainant to engage in the sexual activity in question.",
+      ""
+    ],
+    [
+      "p",
+      "There is no valid consent if:",
+      ""
+    ],
+    [
+      "p",
+      "The person is"
+    ],
+    [
+      "p",
+      "under 16 years old"
+    ],
+    [
+      "p",
+      "(with limited exceptions)"
+    ],
+    [
+      "p",
+      "The complainant is"
+    ],
+    [
+      "p",
+      "unconscious"
+    ],
+    [
+      "p",
+      "or"
+    ],
+    [
+      "p",
+      "incapable of consenting"
+    ],
+    [
+      "p",
+      "Consent is obtained through"
+    ],
+    [
+      "p",
+      "abuse of trust, power, or authority"
+    ],
+    [
+      "p",
+      "The complainant shows"
+    ],
+    [
+      "p",
+      "non-agreement"
+    ],
+    [
+      "p",
+      "at any point"
+    ],
+    [
+      "p",
+      "The accused is"
+    ],
+    [
+      "p",
+      "reckless or wilfully blind"
+    ],
+    [
+      "p",
+      "about consent"
+    ],
+    [
+      "p",
+      "A belief in consent is not a valid defense if it resulted from intoxication, recklessness, or failure to verify consent.",
+      ""
+    ],
+    [
+      "h3",
+      "Facing a Sexual Assault Charge or False Accusation",
+      ""
+    ],
+    [
+      "p",
+      "Being accused of sexual assault is one of the most damaging and stressful experiences anyone can face. Even before trial, accusations can destroy reputations, careers, and relationships.",
+      ""
+    ],
+    [
+      "p",
+      "If you believe you are falsely accused, it’s vital to seek immediate help from an experienced sexual assault lawyer near you. A skilled sexual assault defense lawyer can:",
+      ""
+    ],
+    [
+      "p",
+      "Review police reports and evidence for inconsistencies"
+    ],
+    [
+      "p",
+      "Challenge unreliable witness testimony"
+    ],
+    [
+      "p",
+      "Cross-examine complainants effectively"
+    ],
+    [
+      "p",
+      "Argue constitutional violations (e.g., Charter rights breaches)"
+    ],
+    [
+      "p",
+      "Seek dismissal or withdrawal of charges before trial"
+    ],
+    [
+      "h3",
+      "Why Hire a Sexual Assault Defense Lawyer at Juzkiw Law",
+      ""
+    ],
+    [
+      "p",
+      "At Juzkiw Law Firm, we understand the complexities of sexual assault law in Canada. We provide discreet, compassionate, and strategic representation for those accused of sexual offences.",
+      ""
+    ],
+    [
+      "p",
+      "Our lawyers:",
+      ""
+    ],
+    [
+      "p",
+      "Conduct a full"
+    ],
+    [
+      "p",
+      "evidence analysis"
+    ],
+    [
+      "p",
+      "Identify weaknesses in the Crown’s case"
+    ],
+    [
+      "p",
+      "Protect your"
+    ],
+    [
+      "p",
+      "Charter rights"
+    ],
+    [
+      "p",
+      "during investigation and trial"
+    ],
+    [
+      "p",
+      "Represent you at"
+    ],
+    [
+      "p",
+      "bail hearings, trials, and appeals"
+    ],
+    [
+      "p",
+      "Whether you’re charged or facing a sexual assault false accusation, we’re here to defend your freedom and future.",
+      ""
+    ],
+    [
+      "h3",
+      "Speak to an Experienced Sexual Assault Lawyer Today",
+      ""
+    ],
+    [
+      "p",
+      "If you’re facing a sexual assault charge or false accusation, don’t face it alone. The consequences are serious — and the right defense strategy can make all the difference.",
+      ""
+    ],
+    [
+      "p",
+      "At Juzkiw Law Firm, our Toronto sexual assault defense lawyers provide experienced, compassionate representation to protect your rights.",
+      ""
+    ],
+    [
+      "p",
+      "Call us today at (416) 221-2221 for a confidential consultation.",
+      ""
+    ],
+    [
+      "h2",
+      "Sexual Assault Toronto Lawyer",
+      ""
+    ],
+    [
+      "p",
+      "In Canada, sexual assault is a serious crime. You will need an experienced sexual assault Toronto lawyer to help you with building a legal defense. Contact Juzkiw Law Firm for assistance – (416) 221-2221",
+      ""
+    ],
+    [
+      "h2",
+      "FAQs About Sexual Assault Charges in Canada",
+      ""
+    ],
+    [
+      "p",
+      "1. What should I do if I’m accused of sexual assault?"
+    ],
+    [
+      "p",
+      "Do not speak to the police without legal counsel. Immediately contact a sexual assault lawyer near you for advice before making any statements.",
+      ""
+    ],
+    [
+      "p",
+      "2. Can I be charged if there was consent?"
+    ],
+    [
+      "p",
+      "Consent must be clear, voluntary, and ongoing. If the Crown proves there was no consent or that it was withdrawn, charges can still apply.",
+      ""
+    ],
+    [
+      "p",
+      "3. How can a lawyer help if I’m falsely accused?"
+    ],
+    [
+      "p",
+      "A sexual assault defense lawyer can investigate inconsistencies, gather supporting evidence, and challenge the credibility of false claims.",
+      ""
+    ],
+    [
+      "p",
+      "4. Will I go to jail if convicted?"
+    ],
+    [
+      "p",
+      "Penalties depend on the charge’s severity, but even minor sexual offences often carry mandatory jail time.",
+      ""
+    ],
+    [
+      "p",
+      "5. Are sexual assault charges public?"
+    ],
+    [
+      "p",
+      "Yes, but in certain cases, your lawyer can request publication bans to protect your identity or privacy.",
+      ""
+    ],
+    [
+      "p",
+      "Let us help you!"
+    ],
+    [
+      "h2",
+      "Free Consultation",
+      ""
+    ],
+    [
+      "img",
+      "c243f474b074d57c.png",
+      ""
+    ],
+    [
+      "h4",
+      "Get Free Advice For This Case",
+      ""
+    ],
+    [
+      "h3",
+      "416-221-2221",
+      ""
+    ],
+    [
+      "p",
+      "call us 24/7",
+      ""
+    ],
+    [
+      "a",
+      "contact us today!",
+      "https://www.keylawyer.com/contact/"
+    ],
+    [
+      "h3",
+      "Practice Areas",
+      ""
+    ],
+    [
+      "li",
+      "REAL ESTATE LAW",
+      ""
+    ],
+    [
+      "li",
+      "DOMESTIC VIOLENCE",
+      ""
+    ],
+    [
+      "li",
+      "JUVENILE CRIMES",
+      ""
+    ],
+    [
+      "li",
+      "INSURANCE LAW",
+      ""
+    ],
+    [
+      "li",
+      "HEALTH CARE LAW",
+      ""
+    ],
+    [
+      "li",
+      "CAR ACCIDENTS",
+      ""
+    ]
+  ]
+}

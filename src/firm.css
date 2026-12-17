@@ -1,0 +1,37 @@
+.firmLead,.firmVisit{background:#f7f5ef}
+.firmLead>.wrap,.firmStory,.firmSupport{display:grid;grid-template-columns:38fr 56fr;align-items:center;gap:6%;padding-block:clamp(52px,5.6vw,94px)}
+.firmOpening>small,.firmPlan small,.firmStory small,.firmSupport>div:first-child small,.firmVisit small{display:flex;align-items:center;gap:14px}
+.firm small:before{content:"";display:block;width:42px;height:1px;background:currentColor}
+.firm h1{font-size:clamp(48px,5.4vw,84px);line-height:1.03;letter-spacing:-.045em;margin:23px 0}
+.firmOpening p{font-size:clamp(17px,1.36vw,21px);line-height:1.65}
+.firmLink{display:inline-flex;align-items:center;gap:16px;font-weight:600;font-size:15px;border-bottom:1px solid #ae884f;padding-bottom:5px}
+.firmLink span{font-size:22px;color:#967039}
+.firmPair{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,2vw,32px)}
+.firmPerson>div{overflow:hidden}
+.firmPerson img{width:100%;height:auto;transition:transform .55s}
+.firmPerson:hover img{transform:scale(1.035)}
+.firmPerson h2{display:flex;justify-content:space-between;align-items:center;font-size:clamp(24px,2.18vw,36px);margin:19px 0 6px}
+.firmPerson span{color:#987340;font:21px Arial}
+.firmPerson small,.firm .officeProfile small{margin:0;font-size:10px;color:#79562c}
+.firmPerson small:before,.firm .officeProfile small:before{display:none}
+.firmPlan{background:#16233b;color:white;padding:clamp(48px,5vw,84px) 0}
+.firmPlan small,.firmPlan li span{color:#e3bf87}
+.firmPlan ol{margin:40px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:5%}
+.firmPlan li{border-top:1px solid #ffffff50;padding-top:20px}
+.firmPlan li span{font:italic 23px Georgia}
+.firmPlan h3{margin:14px 0;font-size:clamp(24px,2vw,30px)}
+.firmPlan p{color:#dee3ea;margin:0}
+.firmStory{grid-template-columns:50fr 44fr}
+.firmStory img{width:100%;height:auto}
+.firmStory p a,.firmVisit a:not(.button){text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.firmSupport{border-top:1px solid #dcd6ca;grid-template-columns:36fr 30fr 30fr;gap:2%}
+.firm .officeProfile{margin:0;padding:0;display:block;background:none}
+.firm .officeProfile a{display:flex;align-items:center;gap:6%}
+.firm .officeProfile img{width:46%;aspect-ratio:4/5;object-fit:cover}
+.firm .officeProfile h3{font-size:clamp(21px,1.9vw,29px)}
+.firm .officeProfile span{font-size:14px;display:inline-block;margin-top:15px}
+.firmVisit .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-block:62px;flex-wrap:wrap}
+.firmVisit h2{margin-bottom:12px}
+.firmVisit a[href^=tel]{font:26px Georgia}
+@media(max-width:980px){.firmLead>.wrap,.firmStory{grid-template-columns:1fr;gap:32px}.firmOpening{max-width:670px}.firmOpening h1{font-size:clamp(43px,7vw,62px)}.firmSupport{grid-template-columns:1fr 1fr;gap:30px}.firmSupport>div:first-child{grid-column:1/-1}.firmStory img{max-width:660px;margin:auto}.firmPlan ol{gap:24px}}
+@media(max-width:720px){.firmPlan ol,.firmSupport{grid-template-columns:1fr}.firmLead>.wrap{padding-block:38px}.firmPerson h2{font-size:clamp(18px,5vw,26px);margin-top:13px}.firmPerson span{font-size:15px}.firmPerson small{letter-spacing:.08em;font-size:9px}.firmVisit .wrap{align-items:start;flex-direction:column}.firm .officeProfile img{max-width:160px}.firmOpening p{font-size:16px}.firm h1{margin:14px 0}.firmPlan ol{margin-top:26px}}

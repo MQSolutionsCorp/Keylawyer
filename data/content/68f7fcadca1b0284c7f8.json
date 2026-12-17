@@ -1,0 +1,855 @@
+{
+  "path": "/",
+  "hero": "",
+  "blocks": [
+    [
+      "img",
+      "e99192973792d185.png",
+      ""
+    ],
+    [
+      "p",
+      "You have rights, let us protect them.",
+      ""
+    ],
+    [
+      "h1",
+      "Experienced. Hard-working. Affordable.",
+      ""
+    ],
+    [
+      "p",
+      "Juzkiw Law Firm has extensive legal knowledge and the right business acumen. We help our clients navigate the complex territory of Canadian Law while focusing on managing their strategic needs and bringing them the desired results. We advise individuals and families on every aspect of the law whenever the need arises. Our work caters to Ontario’s multicultural communities.",
+      ""
+    ],
+    [
+      "a",
+      "practce areas",
+      "https://www.keylawyer.com/practice-areas-litigation-lawyer/"
+    ],
+    [
+      "a",
+      "why choose us",
+      "https://www.keylawyer.com/about-us/"
+    ],
+    [
+      "p",
+      "ABOUT juzkiw Law firm"
+    ],
+    [
+      "h2",
+      "We’re Not Just Lawyers, We’re Advocates For Justice And Right",
+      ""
+    ],
+    [
+      "p",
+      "Juzkiw Law Firm has extensive legal knowledge and the right business acumen. We help our clients navigate the complex territory of Canadian Law while focusing on managing their strategic needs and bringing them the desired results.",
+      ""
+    ],
+    [
+      "li",
+      "Reassuring legal answers",
+      ""
+    ],
+    [
+      "li",
+      "We will defend your rights against powerful interests",
+      ""
+    ],
+    [
+      "li",
+      "We provide legal services that benefit our clients immediately",
+      ""
+    ],
+    [
+      "img",
+      "fd2620914c0fb70f.jpg",
+      "Mission"
+    ],
+    [
+      "h3",
+      "our mission",
+      ""
+    ],
+    [
+      "p",
+      "Our mission is to offer our clients first-class value-added professional assistance, combined with an in-depth understanding of the business."
+    ],
+    [
+      "img",
+      "a68f08d2be9e6895.jpg",
+      "Vision"
+    ],
+    [
+      "h3",
+      "our vision",
+      ""
+    ],
+    [
+      "p",
+      "Our primary ideology involves a deep respect for the individual and client, a dedication to affordable service, trust and reliability. As a law firm."
+    ],
+    [
+      "img",
+      "f061c61f61d26253.jpg",
+      "Commitment"
+    ],
+    [
+      "h3",
+      "Our commitment",
+      ""
+    ],
+    [
+      "p",
+      "They will tell you that we are reliable and accessible. Above all, they will tell you we are committed to providing top quality service"
+    ],
+    [
+      "p",
+      "money is recovered"
+    ],
+    [
+      "p",
+      "completed projects"
+    ],
+    [
+      "p",
+      "customers choose us"
+    ],
+    [
+      "p",
+      "experienced lawyer"
+    ],
+    [
+      "p",
+      "WHAT WE ARE EXPERT AT"
+    ],
+    [
+      "h2",
+      "Legal Practice Areas",
+      ""
+    ],
+    [
+      "p",
+      "If you are facing legal challenges as a tenant or landlord, you need the very best legal representation. Our experienced"
+    ],
+    [
+      "a",
+      "tenant lawyers",
+      "https://www.keylawyer.com/practice-area/tenant-eviction-help/"
+    ],
+    [
+      "p",
+      "provide strong advocacy for tenants dealing with eviction disputes and rental issues. Similarly, our skilled"
+    ],
+    [
+      "a",
+      "landlord lawyers",
+      "https://www.keylawyer.com/practice-area/landlord-tenant/"
+    ],
+    [
+      "p",
+      "assist property owners in navigating complex landlord-tenant laws to protect their investments. Additionally, if you are involved in a financial or contractual dispute, our dedicated"
+    ],
+    [
+      "a",
+      "small claims court lawyers",
+      "https://www.keylawyer.com/practice-area/small-claims/"
+    ],
+    [
+      "p",
+      "are here to help you resolve your case efficiently."
+    ],
+    [
+      "h4",
+      "Wills & Estates",
+      ""
+    ],
+    [
+      "img",
+      "cda1aee9003cee60.webp",
+      "A couple meeting with an advisor, smiling and discussing documents."
+    ],
+    [
+      "p",
+      "Need a Wills and Estates lawyer in Toronto or Ontario? Juzkiw Law helps protect your family, assets, and wishes with…"
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/writing-wills-3/"
+    ],
+    [
+      "h4",
+      "Small Claims",
+      ""
+    ],
+    [
+      "img",
+      "62f0c360d3be86c7.webp",
+      "Person signing a document while another reviews it across the table."
+    ],
+    [
+      "p",
+      "A Demand Letter simply increases the chances of gaining what you want without proceeding to court."
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/demand-letter-ontario/"
+    ],
+    [
+      "h4",
+      "Family Law",
+      ""
+    ],
+    [
+      "img",
+      "6f979f8cfa7da191.webp",
+      "Hand placing a ring on another hand over a signed document."
+    ],
+    [
+      "p",
+      "Deciding a Divorce is very stressful and difficult if you don’t get guidance from someone who can make this process…"
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/family-law-toronto/"
+    ],
+    [
+      "h4",
+      "Personal Injury",
+      ""
+    ],
+    [
+      "img",
+      "4b10399ef88c35a3.jpg",
+      "Injured woman with neck brace consulting a lawyer in an office."
+    ],
+    [
+      "p",
+      "Compensate for your medical costs, rehabilitation, and any other treatment you need to recover."
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/personal-injury/"
+    ],
+    [
+      "h4",
+      "Immigration",
+      ""
+    ],
+    [
+      "img",
+      "aa638c2078c0b51a.jpg",
+      "Immigration law book with a passport and judge’s gavel."
+    ],
+    [
+      "p",
+      "Applicants aged 18 to 54 must write a test to assess their knowledge of either English or French, knowledge of…"
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/canadian-citizenship/"
+    ],
+    [
+      "h4",
+      "Criminal Law",
+      ""
+    ],
+    [
+      "img",
+      "9f4f1f754e367787.jpg",
+      "Person with hands cuffed behind their back, indicating arrest."
+    ],
+    [
+      "p",
+      "f you are charged with a criminal offence, your record will negatively impact you. It may prevent you from getting…"
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/criminal-law/"
+    ],
+    [
+      "h4",
+      "Landlord & Tenant",
+      ""
+    ],
+    [
+      "img",
+      "57ad8c14fa09eb2b.jpg",
+      "Landlord meeting tenants with lease papers and house keys on the table."
+    ],
+    [
+      "p",
+      "Rent is an integral part of a Landlord and Tenant Relationship. It is a cycle where a Tenant pays rent…"
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/unpaid-rent/"
+    ],
+    [
+      "h4",
+      "Traffic Tickets (Careless Driving)",
+      ""
+    ],
+    [
+      "img",
+      "33fd0ab84b4e4136.jpg",
+      "Frustrated driver in a car reacting to a traffic ticket."
+    ],
+    [
+      "p",
+      "Defined under Highway Traffic Act, this offense is committed when a driver shows unreasonable care while driving."
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/careless-driving/"
+    ],
+    [
+      "p",
+      "view all practice areas",
+      ""
+    ],
+    [
+      "p",
+      "why choose us"
+    ],
+    [
+      "h2",
+      "The First Choice For Your Problem",
+      ""
+    ],
+    [
+      "p",
+      "We advise individuals and families on every aspect of the law whenever the need arises. Our work caters to Ontario’s multicultural communities.",
+      ""
+    ],
+    [
+      "p",
+      "Our customers present us with complex and varied challenges. Whether it’s a complicated family law issue, immigration issues, or small claims, they need lawyers who contribute to the formulation of creative and solid solutions, combining excellence and technique and that’s why they choose us.",
+      ""
+    ],
+    [
+      "p",
+      "Win Case Rate"
+    ],
+    [
+      "p",
+      "85%"
+    ],
+    [
+      "p",
+      "Development Plan"
+    ],
+    [
+      "p",
+      "78%"
+    ],
+    [
+      "p",
+      "Quality Service"
+    ],
+    [
+      "p",
+      "95%"
+    ],
+    [
+      "p",
+      "Happy Customer"
+    ],
+    [
+      "p",
+      "99%"
+    ],
+    [
+      "h3",
+      "The Best Quality",
+      ""
+    ],
+    [
+      "p",
+      "PoweLegal always works with the criteria for top quality work. the discipline and profession",
+      ""
+    ],
+    [
+      "h3",
+      "Legal Experience",
+      ""
+    ],
+    [
+      "p",
+      "We have the best skilled lawyers with many years of background knowledge and experience.",
+      ""
+    ],
+    [
+      "h3",
+      "Award & Certificates",
+      ""
+    ],
+    [
+      "p",
+      "It's ideal for hanging on any wall in your law firms' office. Your clients will notice it very easily",
+      ""
+    ],
+    [
+      "p",
+      "Frequently asked questions"
+    ],
+    [
+      "h2",
+      "Client Popular Question",
+      ""
+    ],
+    [
+      "img",
+      "aa6a46d1ef47a0f5.jpeg",
+      "Three lawyers posing together in an office with documents on a desk."
+    ],
+    [
+      "li",
+      "We are striving for excellence in work",
+      ""
+    ],
+    [
+      "li",
+      "We have strong communication skills to build the evidence and tell the client’s story",
+      ""
+    ],
+    [
+      "li",
+      "We work together and involve clients to make informed decisions at each and every step",
+      ""
+    ],
+    [
+      "li",
+      "We are trustworthy and we have a transparent and affordable billing",
+      ""
+    ],
+    [
+      "li",
+      "We care about respecting the clients",
+      ""
+    ],
+    [
+      "li",
+      "We are hardworking and result oriented.",
+      ""
+    ],
+    [
+      "a",
+      "VIEW ALL ATTORNEYS",
+      "https://www.keylawyer.com/our-team/"
+    ],
+    [
+      "p",
+      "Juzkiw Law Firm"
+    ],
+    [
+      "h2",
+      "How We Works",
+      ""
+    ],
+    [
+      "li",
+      "We are striving for excellence in work",
+      ""
+    ],
+    [
+      "li",
+      "We have strong communication skills to build the evidence and tell the client’s story",
+      ""
+    ],
+    [
+      "li",
+      "We work together and involve clients to make informed decisions at each and every step",
+      ""
+    ],
+    [
+      "li",
+      "We are trustworthy and we have a transparent and affordable billing",
+      ""
+    ],
+    [
+      "li",
+      "We care about respecting the clients",
+      ""
+    ],
+    [
+      "li",
+      "We are hardworking and result oriented.",
+      ""
+    ],
+    [
+      "p",
+      "Do you charge for a consultation?"
+    ],
+    [
+      "p",
+      "We never charge for an initial consultation. At the free initial consultation, we will discuss the details of your potential case, the legal process and answer any questions you may have.",
+      ""
+    ],
+    [
+      "p",
+      "What about out-of-pocket fees?"
+    ],
+    [
+      "p",
+      "We never charge for an initial consultation. At the free initial consultation, we will discuss the details of your potential case, the legal process and answer any questions you may have.",
+      ""
+    ],
+    [
+      "p",
+      "Who will work on my case?"
+    ],
+    [
+      "p",
+      "We never charge for an initial consultation. At the free initial consultation, we will discuss the details of your potential case, the legal process and answer any questions you may have.",
+      ""
+    ],
+    [
+      "p",
+      "Does it matter how long I wait to file a lawsuit?"
+    ],
+    [
+      "p",
+      "We never charge for an initial consultation. At the free initial consultation, we will discuss the details of your potential case, the legal process and answer any questions you may have.",
+      ""
+    ],
+    [
+      "p",
+      "How much can I expect to win?"
+    ],
+    [
+      "p",
+      "We never charge for an initial consultation. At the free initial consultation, we will discuss the details of your potential case, the legal process and answer any questions you may have.",
+      ""
+    ],
+    [
+      "a",
+      "CONTACT US",
+      "https://www.keylawyer.com/contact/"
+    ],
+    [
+      "p",
+      "hands-on experience"
+    ],
+    [
+      "h2",
+      "Recent Case Studies",
+      ""
+    ],
+    [
+      "p",
+      "Our commitment and dedication to continually move forward enables us to improve our representation and provide you with a service you can’t find anywhere else.",
+      ""
+    ],
+    [
+      "a",
+      "view all case studies",
+      "https://www.keylawyer.com/"
+    ],
+    [
+      "p",
+      "testimonials"
+    ],
+    [
+      "h2",
+      "What Clients Say About Us?",
+      ""
+    ],
+    [
+      "p",
+      "[trustindex no-registration=google]"
+    ],
+    [
+      "p",
+      "“ Im so happy with the team at PowerLeagal Law Firm!! The entire staff is so welcoming, professional and are all outstanding advocates. I’m especially grateful for my handling attorney, Matt Khan. Since day one he provided positive, hopeful yet realistic assurances, regarding my case. My motor vehicle collision was truly a life altering and devastating interruption in my life ”"
+    ],
+    [
+      "img",
+      "2c72e6c7eddc281f.jpg",
+      "Client"
+    ],
+    [
+      "p",
+      "Kourtney Holland"
+    ],
+    [
+      "p",
+      "Family Law Service"
+    ],
+    [
+      "p",
+      "“ Im so happy with the team at PowerLeagal Law Firm!! The entire staff is so welcoming, professional and are all outstanding advocates. I’m especially grateful for my handling attorney, Matt Khan. Since day one he provided positive, hopeful yet realistic assurances, regarding my case. My motor vehicle collision was truly a life altering and devastating interruption in my life ”"
+    ],
+    [
+      "img",
+      "6cec814c79a1500f.jpg",
+      "Client"
+    ],
+    [
+      "p",
+      "Karla Clinton"
+    ],
+    [
+      "p",
+      "Business Law Service"
+    ],
+    [
+      "p",
+      "“ Im so happy with the team at PowerLeagal Law Firm!! The entire staff is so welcoming, professional and are all outstanding advocates. I’m especially grateful for my handling attorney, Matt Khan. Since day one he provided positive, hopeful yet realistic assurances, regarding my case. My motor vehicle collision was truly a life altering and devastating interruption in my life ”"
+    ],
+    [
+      "img",
+      "89768bbe7bbdb542.jpg",
+      "Client"
+    ],
+    [
+      "p",
+      "Maria Martinez"
+    ],
+    [
+      "p",
+      "Family Law Service"
+    ],
+    [
+      "img",
+      "c0c7a2e5312179e9.png",
+      "Client Image"
+    ],
+    [
+      "img",
+      "29b13d19fd1a5b0f.png",
+      "Client Image"
+    ],
+    [
+      "img",
+      "c1d09dd05b4e9dee.png",
+      "Client Image"
+    ],
+    [
+      "img",
+      "75ab36ac51aa9519.png",
+      "Client Image"
+    ],
+    [
+      "h2",
+      "Get A Free Consulting!",
+      ""
+    ],
+    [
+      "p",
+      "Are you struggling and need help from a lawyer? Contact us for a free consultation",
+      ""
+    ],
+    [
+      "p",
+      "Our location",
+      ""
+    ],
+    [
+      "p",
+      "4750 Yonge St Unit 346,Toronto, ON M2N 0J6, Canada",
+      ""
+    ],
+    [
+      "a",
+      "GET DIRECTIONS",
+      ""
+    ],
+    [
+      "p",
+      "quick contact",
+      ""
+    ],
+    [
+      "p",
+      "Phone: (416) 221-2221",
+      ""
+    ],
+    [
+      "p",
+      "Email: [email protected]",
+      ""
+    ],
+    [
+      "p",
+      "“ We will answer you within 24 hours via email, or you can call us directly, we are always ready to serve. Thank ”"
+    ],
+    [
+      "img",
+      "5430acec7f9a5f28.png",
+      ""
+    ],
+    [
+      "h2",
+      "(416) 221-2221",
+      ""
+    ],
+    [
+      "img",
+      "8f83daeae5caecbf.png",
+      "women"
+    ],
+    [
+      "p",
+      "What news do we have today?"
+    ],
+    [
+      "h2",
+      "Latest New & Blog",
+      ""
+    ],
+    [
+      "p",
+      "Read the latest news from us to know the general legal situation of the world, country and more Adipisicing elit sed dole there eiusmod tempor",
+      ""
+    ],
+    [
+      "h3",
+      "The Quiet Drama of a Digital Table",
+      ""
+    ],
+    [
+      "p",
+      "By"
+    ],
+    [
+      "p",
+      "December 15, 2026"
+    ],
+    [
+      "a",
+      "No Comments",
+      "https://www.keylawyer.com/the-quiet-drama-of-a-digital-table-d2a0106/"
+    ],
+    [
+      "p",
+      "The Quiet Drama of a Digital Table On a mixed gaming page, the live table deserves…"
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/the-quiet-drama-of-a-digital-table-d2a0106/"
+    ],
+    [
+      "h3",
+      "Difference Between Criminal Law and Civil Law",
+      ""
+    ],
+    [
+      "p",
+      "By"
+    ],
+    [
+      "p",
+      "August 15, 2025"
+    ],
+    [
+      "a",
+      "No Comments",
+      "https://www.keylawyer.com/difference-between-criminal-law-and-civil-law/"
+    ],
+    [
+      "p",
+      "Difference Between Criminal Law and Civil Law When it comes to understanding the Canadian legal system,…"
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/difference-between-criminal-law-and-civil-law/"
+    ],
+    [
+      "h3",
+      "How to Get a Peace Bond in Ontario",
+      ""
+    ],
+    [
+      "p",
+      "By"
+    ],
+    [
+      "p",
+      "August 10, 2025"
+    ],
+    [
+      "a",
+      "No Comments",
+      "https://www.keylawyer.com/how-to-get-a-peace-bond-in-ontario/"
+    ],
+    [
+      "p",
+      "How to Get a Peace Bond in Ontario If you feel threatened or fear that someone…"
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/how-to-get-a-peace-bond-in-ontario/"
+    ],
+    [
+      "h3",
+      "How to Get a Restraining Order in Ontario",
+      ""
+    ],
+    [
+      "p",
+      "By"
+    ],
+    [
+      "p",
+      "August 9, 2025"
+    ],
+    [
+      "a",
+      "No Comments",
+      "https://www.keylawyer.com/how-to-get-a-restraining-order-in-ontario/"
+    ],
+    [
+      "p",
+      "How to Get a Restraining Order in Ontario If you are facing threats, harassment, or fear…"
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/how-to-get-a-restraining-order-in-ontario/"
+    ],
+    [
+      "img",
+      "05ec02313f402a67.webp",
+      "How to press charges on someone"
+    ],
+    [
+      "h3",
+      "How to press charges on someone for assault?",
+      ""
+    ],
+    [
+      "p",
+      "By"
+    ],
+    [
+      "p",
+      "November 13, 2024"
+    ],
+    [
+      "a",
+      "No Comments",
+      "https://www.keylawyer.com/how-to-press-charges-on-someone-for-assault/"
+    ],
+    [
+      "p",
+      "What Happens When You Press Charges on Someone for Assault? When you’re the victim of an…"
+    ],
+    [
+      "a",
+      "READ MORE",
+      "https://www.keylawyer.com/how-to-press-charges-on-someone-for-assault/"
+    ]
+  ]
+}

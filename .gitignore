@@ -1,0 +1,11 @@
+node_modules/
+.env*
+*.log
+*.pem
+dist/
+src/view.generated.mjs
+work/
+
+reports/
+public/
+*.zip

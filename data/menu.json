@@ -1,0 +1,734 @@
+[
+  {
+    "label": "Home",
+    "path": "/",
+    "children": []
+  },
+  {
+    "label": "About Us",
+    "path": "/about-us/",
+    "children": [
+      {
+        "label": "Our Team",
+        "path": "/our-team/",
+        "children": []
+      }
+    ]
+  },
+  {
+    "label": "Practice Areas",
+    "path": "/practice-areas-litigation-lawyer/",
+    "children": [
+      {
+        "label": "Family Law",
+        "path": "/family-law-toronto/",
+        "children": [
+          {
+            "label": "Restraining Order",
+            "path": "/restraining-order/",
+            "children": []
+          },
+          {
+            "label": "Partner Abuse",
+            "path": "/partner-abuse/",
+            "children": []
+          },
+          {
+            "label": "Spousal Support",
+            "path": "/spousal-support/",
+            "children": []
+          },
+          {
+            "label": "Separation and Divorce",
+            "path": "/separation-and-divorce/",
+            "children": []
+          },
+          {
+            "label": "Family Violence",
+            "path": "/family-violence/",
+            "children": []
+          },
+          {
+            "label": "Division of Property",
+            "path": "/division-of-property/",
+            "children": []
+          },
+          {
+            "label": "Common-Law Relationship",
+            "path": "/common-law-relationship/",
+            "children": []
+          },
+          {
+            "label": "Child Protection",
+            "path": "/child-protection/",
+            "children": []
+          },
+          {
+            "label": "Child Custody",
+            "path": "/child-custody-ontario/",
+            "children": []
+          },
+          {
+            "label": "Child Access",
+            "path": "/child-access/",
+            "children": []
+          },
+          {
+            "label": "Abusive Relationships",
+            "path": "/abusive-relationships/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Criminal Law",
+        "path": "/criminal-law/",
+        "children": [
+          {
+            "label": "Traffic Tickets (Careless Driving)",
+            "path": "/careless-driving/",
+            "children": []
+          },
+          {
+            "label": "Bail Hearing",
+            "path": "/bail-hearing-2/",
+            "children": []
+          },
+          {
+            "label": "Assault Charges",
+            "path": "/charged-with-assault-charges/",
+            "children": []
+          },
+          {
+            "label": "Dangerous Driving Defence",
+            "path": "/dangerous-driving-defence-lawyer/",
+            "children": []
+          },
+          {
+            "label": "Drug Offences",
+            "path": "/drug-offences/",
+            "children": []
+          },
+          {
+            "label": "Fingerprint Destruction and Pardons",
+            "path": "/fingerprint-destruction-and-pardons/",
+            "children": []
+          },
+          {
+            "label": "Firearms Crimes",
+            "path": "/weapons-and-firearms-crimes/",
+            "children": []
+          },
+          {
+            "label": "Fraud and Identity Theft",
+            "path": "/fraud-and-identity-theft/",
+            "children": []
+          },
+          {
+            "label": "Impaired Driving (DUI)",
+            "path": "/impaired-driving-dui/",
+            "children": []
+          },
+          {
+            "label": "Kidnapping, Forced Confinement, Hostage-taking",
+            "path": "/kidnapping-forced-confinement-hostage-taking/",
+            "children": []
+          },
+          {
+            "label": "Murder, Manslaughter, and Infanticide",
+            "path": "/murder-manslaughter-and-infanticide/",
+            "children": []
+          },
+          {
+            "label": "Robbery or Theft",
+            "path": "/robbery-or-theft/",
+            "children": []
+          },
+          {
+            "label": "Sexual Assault",
+            "path": "/sexual-assault/",
+            "children": []
+          },
+          {
+            "label": "Weapons Offences",
+            "path": "/practice-area/criminal-law/weapons-offense/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Immigration",
+        "path": "/canadian-citizenship/",
+        "children": [
+          {
+            "label": "Canadian Citizenship",
+            "path": "/canadian-citizenships/",
+            "children": []
+          },
+          {
+            "label": "Caregiver Programs",
+            "path": "/caregiver-programs/",
+            "children": []
+          },
+          {
+            "label": "Express Entry",
+            "path": "/express-entry/",
+            "children": []
+          },
+          {
+            "label": "Federal Business Class",
+            "path": "/federal-business-class/",
+            "children": []
+          },
+          {
+            "label": "Humanitarian and Compassionate Application",
+            "path": "/humanitarian-and-compassionate-application-hc/",
+            "children": []
+          },
+          {
+            "label": "Inadmissibility",
+            "path": "/inadmissibility/",
+            "children": []
+          },
+          {
+            "label": "Provincial Nominee Program",
+            "path": "/provincial-nominee-program/",
+            "children": []
+          },
+          {
+            "label": "Refugee Protection",
+            "path": "/refugee-protection/",
+            "children": []
+          },
+          {
+            "label": "Student Visa",
+            "path": "/student-visa/",
+            "children": []
+          },
+          {
+            "label": "Visitor Visa",
+            "path": "/visitor-visa/",
+            "children": []
+          },
+          {
+            "label": "Work Permit",
+            "path": "/work-permit/",
+            "children": []
+          },
+          {
+            "label": "Immigration Resources",
+            "path": "/practice-area/immigration/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Civil Litigation",
+        "path": "/affordable-appeal-lawyer/",
+        "children": [
+          {
+            "label": "Appeal Lawyer",
+            "path": "/affordable-appeal-lawyers/",
+            "children": []
+          },
+          {
+            "label": "Class Action Cases",
+            "path": "/class-action-cases/",
+            "children": []
+          },
+          {
+            "label": "Construction Litigation",
+            "path": "/construction-litigation-construction-lawyer/",
+            "children": []
+          },
+          {
+            "label": "Contract Dispute",
+            "path": "/contract-lawyer-toronto/",
+            "children": []
+          },
+          {
+            "label": "Toronto Insurance Claim Lawyer",
+            "path": "/toronto-insurance-claim-lawyer/",
+            "children": []
+          },
+          {
+            "label": "Civil Litigation Resources",
+            "path": "/practice-area/civil-litigation/",
+            "children": []
+          },
+          {
+            "label": "Property Disputes",
+            "path": "/practice-area/civil-litigation/property-dispute/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Small Claims",
+        "path": "/demand-letter-ontario/",
+        "children": [
+          {
+            "label": "Breach of Contract",
+            "path": "/breach-of-contract/",
+            "children": []
+          },
+          {
+            "label": "Debt Collections",
+            "path": "/debt-collections/",
+            "children": []
+          },
+          {
+            "label": "Demand Letter",
+            "path": "/demand-letter/",
+            "children": []
+          },
+          {
+            "label": "Enforcement and Collections",
+            "path": "/enforcement-and-collections/",
+            "children": []
+          },
+          {
+            "label": "Negligence",
+            "path": "/negligence/",
+            "children": []
+          },
+          {
+            "label": "Property Damage",
+            "path": "/property-damage/",
+            "children": []
+          },
+          {
+            "label": "Small Claims Court Resources",
+            "path": "/practice-area/small-claims/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Personal Injury",
+        "path": "/personal-injury/",
+        "children": [
+          {
+            "label": "ATV, Boat and Snowmobile Accidents",
+            "path": "/atv-boat-accident-and-snowmobile-accidents-personal-injury-lawyer-toronto/",
+            "children": []
+          },
+          {
+            "label": "Brain Injury",
+            "path": "/brain-injury-lawyer-toronto/",
+            "children": []
+          },
+          {
+            "label": "Car Accidents",
+            "path": "/car-accidents/",
+            "children": []
+          },
+          {
+            "label": "Disability Claim",
+            "path": "/disability-claim/",
+            "children": []
+          },
+          {
+            "label": "Disability Lawyer",
+            "path": "/disability-lawyer-disability-claim/",
+            "children": []
+          },
+          {
+            "label": "Dog Bites and Animal Attacks",
+            "path": "/dog-bites-and-animal-attacks/",
+            "children": []
+          },
+          {
+            "label": "Long-Term Disability (LTD)",
+            "path": "/long-term-disability/",
+            "children": []
+          },
+          {
+            "label": "Motorcycle Accident",
+            "path": "/motorcycle-accidents/",
+            "children": []
+          },
+          {
+            "label": "Pedestrian Accident",
+            "path": "/pedestrian-accident/",
+            "children": []
+          },
+          {
+            "label": "Slip and Fall Injuries",
+            "path": "/slip-and-fall-injuries/",
+            "children": []
+          },
+          {
+            "label": "Workplace Injury",
+            "path": "/workplace-injury-wsib/",
+            "children": []
+          },
+          {
+            "label": "Wrongful Death",
+            "path": "/wrongful-death/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Negligence Lawyers",
+        "path": "/professional-negligence/",
+        "children": [
+          {
+            "label": "Accountant Negligence",
+            "path": "/accountant-negligence/",
+            "children": []
+          },
+          {
+            "label": "Engineer Negligence",
+            "path": "/engineer-negligence/",
+            "children": []
+          },
+          {
+            "label": "Financial Advisor Negligence",
+            "path": "/financial-advisor-negligence/",
+            "children": []
+          },
+          {
+            "label": "Lawyer Negligence",
+            "path": "/lawyer-negligence/",
+            "children": []
+          },
+          {
+            "label": "Medical Negligence",
+            "path": "/practice-area/professional-negligence/medical-negligence/",
+            "children": []
+          },
+          {
+            "label": "Teacher Negligence",
+            "path": "/teacher-negligence/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Construction Liens",
+        "path": "/construction-liens/",
+        "children": [
+          {
+            "label": "Construction Bonds",
+            "path": "/construction-bonds/",
+            "children": []
+          },
+          {
+            "label": "Construction Holdbacks",
+            "path": "/holdbacks/",
+            "children": []
+          },
+          {
+            "label": "Insolvency",
+            "path": "/insolvency/",
+            "children": []
+          },
+          {
+            "label": "Prompt Payment",
+            "path": "/prompt-payment/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Notary / Commissioner of Oaths",
+        "path": "/notarization-certified-copies/",
+        "children": [
+          {
+            "label": "Affidavits and Declarations",
+            "path": "/declaration-affidavits/",
+            "children": []
+          },
+          {
+            "label": "Invitation Letters and Consent Letters",
+            "path": "/invitation-letters-and-consent-letters/",
+            "children": []
+          },
+          {
+            "label": "Notarization and Certified Copies",
+            "path": "/notarizations-certified-copies/",
+            "children": []
+          },
+          {
+            "label": "RCMP Fingerprints",
+            "path": "/rcmp-fingerprints/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Landlord & Tenant",
+        "path": "/unpaid-rent/",
+        "children": [
+          {
+            "label": "Unpaid Rent",
+            "path": "/unpaid-rents/",
+            "children": []
+          },
+          {
+            "label": "Tenant Eviction Help",
+            "path": "/tenant-eviction-help/",
+            "children": []
+          },
+          {
+            "label": "Collecting Rent and Damages After Eviction",
+            "path": "/after-eviction-collecting-unpaid-rent-and-damages/",
+            "children": []
+          },
+          {
+            "label": "Persistently Late Rent",
+            "path": "/persistently-late-rent/",
+            "children": []
+          },
+          {
+            "label": "Property Damage",
+            "path": "/practice-area/landlord-tenant/property-damage/",
+            "children": []
+          },
+          {
+            "label": "Tenant Remedies",
+            "path": "/practice-area/landlord-tenant/tenant-remedies/",
+            "children": []
+          },
+          {
+            "label": "Landlord and Tenant Disputes",
+            "path": "/practice-area/landlord-tenant/landlord-and-tenant-disputes/",
+            "children": []
+          },
+          {
+            "label": "Repairs and Deposit Returns",
+            "path": "/practice-area/civil-litigation/landlords-failure-to-repair-return-deposit/",
+            "children": []
+          },
+          {
+            "label": "Landlord Harassment",
+            "path": "/practice-area/landlord-tenant/landlord-harassment/",
+            "children": []
+          },
+          {
+            "label": "Preparing for an LTB Hearing",
+            "path": "/practice-area/landlord-tenant/preparing-for-ltb-hearing/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Real Estate Law",
+        "path": "/purchase-sale-property/",
+        "children": [
+          {
+            "label": "Condominium Law",
+            "path": "/condominiums-law/",
+            "children": []
+          },
+          {
+            "label": "Mortgage Refinancing",
+            "path": "/mortgage-refinancing/",
+            "children": []
+          },
+          {
+            "label": "Purchase and Sale Property",
+            "path": "/purchase-sale-propertys/",
+            "children": []
+          },
+          {
+            "label": "Real Estate Resources",
+            "path": "/practice-area/real-estate-law/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Condo Disputes",
+        "path": "/condo-disputes/",
+        "children": [
+          {
+            "label": "Infestation",
+            "path": "/infestation-issues/",
+            "children": []
+          },
+          {
+            "label": "Lighting Issues",
+            "path": "/lighting-issues/",
+            "children": []
+          },
+          {
+            "label": "Request for Condominium Records",
+            "path": "/request-for-condominium-records/",
+            "children": []
+          },
+          {
+            "label": "Short-Term Rentals",
+            "path": "/short-term-rental-issue/",
+            "children": []
+          },
+          {
+            "label": "Vehicle Operations",
+            "path": "/vehicle-operations/",
+            "children": []
+          },
+          {
+            "label": "Smoke and Vapour",
+            "path": "/smoke-and-vapour-condo-issues/",
+            "children": []
+          },
+          {
+            "label": "Odours",
+            "path": "/odour-complaints-condo/",
+            "children": []
+          },
+          {
+            "label": "Condo Parking Disputes",
+            "path": "/condo-parking-dispute/",
+            "children": []
+          },
+          {
+            "label": "Condo Property Management",
+            "path": "/condo-management/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Business Law",
+        "path": "/corporations/",
+        "children": [
+          {
+            "label": "Shareholder Disputes",
+            "path": "/shareholder-disputes/",
+            "children": []
+          },
+          {
+            "label": "Shareholder Agreement",
+            "path": "/shareholder-agreement/",
+            "children": []
+          },
+          {
+            "label": "Mergers and Acquisitions",
+            "path": "/merger-and-acquisition/",
+            "children": []
+          },
+          {
+            "label": "Dissolution of the Company",
+            "path": "/dissolution-of-the-company/",
+            "children": []
+          },
+          {
+            "label": "Corporate Records",
+            "path": "/corporate-records/",
+            "children": []
+          },
+          {
+            "label": "Commercial Litigation",
+            "path": "/commercial-litigation/",
+            "children": []
+          },
+          {
+            "label": "Commercial Lease",
+            "path": "/commercial-lease-2/",
+            "children": []
+          },
+          {
+            "label": "Buying/Selling Company",
+            "path": "/buying-selling-company/",
+            "children": []
+          },
+          {
+            "label": "Business Lawyer Advisory",
+            "path": "/business-lawyer-business-advisory-services-toronto/",
+            "children": []
+          },
+          {
+            "label": "Business Formation",
+            "path": "/business-formation/",
+            "children": []
+          },
+          {
+            "label": "Business Debt Collection",
+            "path": "/business-debt-collection-small-business-lawyer/",
+            "children": []
+          },
+          {
+            "label": "Corporation",
+            "path": "/corporations/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Wills & Estates",
+        "path": "/writing-wills-3/",
+        "children": [
+          {
+            "label": "Power of Attorney in Ontario",
+            "path": "/powers-of-attorneys-in-ontario/",
+            "children": []
+          },
+          {
+            "label": "Probate After a Death",
+            "path": "/probating-will-after-someone-passes-away/",
+            "children": []
+          },
+          {
+            "label": "Tax and Estate Planning",
+            "path": "/tax-and-estate-planning-2/",
+            "children": []
+          },
+          {
+            "label": "Writing Wills",
+            "path": "/writing-wills/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Employment Law",
+        "path": "/wrongful-dismissal/",
+        "children": [
+          {
+            "label": "Ministry of Labour Complaints",
+            "path": "/ministry-of-labor-complaints/",
+            "children": []
+          },
+          {
+            "label": "Workplace Conflict",
+            "path": "/workplace-conflict/",
+            "children": []
+          },
+          {
+            "label": "Policy Issues",
+            "path": "/policy-issues/",
+            "children": []
+          },
+          {
+            "label": "Termination of Employee",
+            "path": "/termination-of-employee/",
+            "children": []
+          },
+          {
+            "label": "Wrongful Dismissal",
+            "path": "/practice-area/employment-law/wrongful-dismissal/",
+            "children": []
+          },
+          {
+            "label": "Employment Law Resources",
+            "path": "/practice-area/employment-law/",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Blog",
+    "path": "/blog/",
+    "children": []
+  },
+  {
+    "label": "Contact",
+    "path": "/contact/",
+    "children": []
+  }
+]

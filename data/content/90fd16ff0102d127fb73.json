@@ -1,0 +1,46 @@
+{
+  "path": "/contact/",
+  "hero": "",
+  "blocks": [
+    [
+      "h3",
+      "Contact Us",
+      ""
+    ],
+    [
+      "p",
+      "Office: (416) 221-2221Fax: (416) 290-5059Email: [email protected]",
+      ""
+    ],
+    [
+      "h3",
+      "Address Here",
+      ""
+    ],
+    [
+      "p",
+      "Address: 4750 Yonge St Unit 346, Toronto, ON M2N 0J6, Canada",
+      ""
+    ],
+    [
+      "a",
+      "GET DIRECTION",
+      ""
+    ],
+    [
+      "h3",
+      "Connect with Us",
+      ""
+    ],
+    [
+      "h2",
+      "You need help with legal matters, Have a question or need more information? Just drop us a line!",
+      ""
+    ],
+    [
+      "p",
+      "Give us a call or drop by anytime, we endeavour to answer all enquiries within 24 hours on business days. We will be happy to answer your questions.",
+      ""
+    ]
+  ]
+}
