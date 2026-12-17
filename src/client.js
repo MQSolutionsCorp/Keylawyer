@@ -109,11 +109,15 @@ if(form){
  form.onsubmit=async e=>{
   e.preventDefault()
   if(preview){output.textContent='Form validated. Nothing was sent or stored.';return}
+  if(submit.disabled)return
   submit.disabled=true
+  output.textContent='Sending your inquiry…'
   try{
    const body=Object.fromEntries(new FormData(form))
    body.source_page=location.pathname
-   const res=await fetch('/api/leads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+   const res=await fetch(form.action,{method:'POST',credentials:'omit',signal:AbortSignal.timeout(30000),headers:{'Content-Type':'application/json','X-Lead-Form':'1'},body:JSON.stringify(body)})
+   if(res.status===429){output.textContent='Too many attempts. Please call (416) 221-2221 or try again later.';return}
+   if(res.status===400){output.textContent='Please check your details and use plain text without angle brackets.';return}
    const data=await res.json()
    if(!res.ok||!data.reference||data.preview)throw Error()
    output.textContent='Your request was sent. Reference '+data.reference

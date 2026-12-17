@@ -27,14 +27,14 @@ function Header({p}){
 function Contact(){
  return <section className="inquiry" id="consultation"><div className="wrap columns">
  <div><small>Contact us</small><h2>Free Consultation</h2><p>{original["/contact/"].blocks[7][1]}</p><p>{original[practice].blocks[64][1]}</p><a className="phone" href={phone}>(416) 221-2221</a><p>Fax: (416) 290-5059<br/><a href="mailto:info@keylaw.com">info@keylaw.com</a></p><a href={map}>4750 Yonge Street, Unit 346<br/>Toronto, ON M2N 0J6, Canada</a></div>
- <form action="/api/leads" method="post" id="lead"><div className="pair">
- {['name','email','phone','location'].map((field,i)=><label key={field}>{['Full name','Email address','Phone (optional)','Ontario city or region'][i]}<input name={field} autoComplete={['name','email','tel','address-level2'][i]} type={['text','email','tel','text'][i]} required={i!==2} maxLength={i===1?200:100}/></label>)}</div>
+ <form action="https://www.keybusinesslaw.com/api/keylawyer-contact" method="post" id="lead"><div className="pair">
+ {['name','email','phone','location'].map((field,i)=><label key={field}>{['Full name','Email address','Phone (optional)','Ontario city or region'][i]}<input name={field} autoComplete={['name','email','tel','address-level2'][i]} type={['text','email','tel','text'][i]} minLength={i===0?2:undefined} required={i!==2} maxLength={i===1?200:100}/></label>)}</div>
  <label>Practice area<select name="need" required defaultValue=""><option value="" disabled>Select a practice area</option>{groups.map(x=><option key={x.label}>{x.label}</option>)}<option>Other</option></select></label>
  <details><summary>Additional details (optional)</summary><div className="pair"><label>Business or company<input name="company" autoComplete="organization" maxLength="100"/></label><label>Preferred callback time<input name="preferred_callback_time" maxLength="80"/></label></div>
  <label>Brief, non-confidential description<textarea name="message" maxLength="1200" rows="3"/></label></details>
  <input name="website" className="trap" aria-hidden="true" autoComplete="off" tabIndex="-1"/>
- <p>We use your details to respond to this inquiry, as described in our <a href="/privacy-policy/">privacy policy</a>. Submitting does not create a lawyer-client relationship or confirm an appointment. Please wait for conflict checks and an engagement before sharing confidential information.</p>
- <button className="button">Request a consultation <span>→</span></button><output aria-live="polite"/></form></div></section>
+ <p>Please do not include confidential details. We use your information to respond to this inquiry, as described in our <a href="/privacy-policy/">privacy policy</a>. Submitting does not create a lawyer-client relationship or confirm an appointment. Please wait for conflict checks and an engagement before sharing confidential information.</p>
+ <button className="button">Send inquiry <span>→</span></button><output aria-live="polite"/></form></div></section>
 }
 function Home({p}){
  return <>

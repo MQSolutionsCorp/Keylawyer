@@ -21,12 +21,13 @@ for(const [file,hash] of Object.entries(hashes)){
  if(file.startsWith('wp-content/')){writeAsset(file);continue}
  let s=read('dist/'+file)
  if(file.endsWith('.html')){
- s=s.replace(/<form id="lead"[^>]*>.*?<\/form>/gs,()=>{forms++;return '<div><h3>Request a consultation</h3><p>Please call or email us to arrange a time. Leave confidential details out of your first email.</p><a class="button" href="tel:+14162212221">Call (416) 221-2221</a> <a class="button" href="mailto:info@keylaw.com">Email our office</a></div>'})
+ const contact=file==="index.html"||file==="contact/index.html"
+ if(!contact)s=s.replace(/<form id="lead"[^>]*>.*?<\/form>/gs,()=>{forms++;return '<div><h3>Request a consultation</h3><p>Please call or email us to arrange a time. Leave confidential details out of your first email.</p><a class="button" href="tel:+14162212221">Call (416) 221-2221</a> <a class="button" href="mailto:info@keylaw.com">Email our office</a></div>'})
  const $=load(s),canonical=base+'/'+file.replace(/index\.html$/,'')
  assert.equal($('link[rel=canonical]').attr('href'),canonical)
  assert($('meta[name=description]').attr('content')&&$('title').text()&&$('a[href="tel:+14162212221"]').length)
  assert(JSON.parse($('script[type="application/ld+json"]').text())['@graph'].some(g=>g.url===canonical))
- assert(!$('form#lead').length)
+ assert.equal($('form#lead').length,contact?1:0)
  }
  fs.mkdirSync(dir+file.slice(0,file.lastIndexOf('/')+1),{recursive:true})
  fs.writeFileSync(dir+file,s)
