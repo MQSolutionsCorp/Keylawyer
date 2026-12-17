@@ -101,6 +101,7 @@ one('[data-search=directory]')?.addEventListener('input',e=>{
  links.forEach(el=>el.hidden=!el.textContent.toLowerCase().includes(q))
  one('#status').textContent=links.every(el=>el.hidden)?'No results found.':''
 })
+import {showReceipt} from './receipt.mjs'
 const form=one('#lead')
 if(form){
  const output=form.querySelector('output'),submit=form.querySelector('button')
@@ -120,8 +121,8 @@ if(form){
    if(res.status===400){output.textContent='Please check your details and use plain text without angle brackets.';return}
    const data=await res.json()
    if(!res.ok||!data.reference||data.preview)throw Error()
-   output.textContent='Your request was sent. Reference '+data.reference
    form.reset()
+   showReceipt(output,data.reference)
   }catch{output.textContent='Delivery could not be confirmed. Please call (416) 221-2221.'}
   finally{submit.disabled=false}
  }

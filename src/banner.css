@@ -17,6 +17,9 @@
 .homeBanner form p{line-height:1.45;margin:0 0 14px}
 .homeBanner .button{width:100%;min-height:47px}
 .homeBanner output:empty{display:none}
+#lead output:has(strong){background:#f5f7fa;color:#162439;border-left:3px solid #bd995b;padding:16px 18px;margin-top:16px;font:400 15px/1.55 Arial,sans-serif}
+#lead output strong{display:block;font:600 21px/1.25 Georgia,serif;margin-bottom:8px}
+#lead output span:last-child{display:block;margin-top:10px;font-size:13px;font-weight:600;overflow-wrap:anywhere}
 @media(max-width:900px){
 .homeBanner .heroimg{width:100%;height:min(77vw,570px);object-position:center top}
 .homeBanner.hero:before{background:linear-gradient(180deg,#0d172600 0,#09172abb min(34vw,244px),#142039 min(75vw,550px))}

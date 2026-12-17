@@ -81,3 +81,23 @@ assert.equal(intake('.careBand img').length,1)
 assert.equal(intake('.legalLinks a').length,4)
 assert.equal(intake('.bar a:first-child').attr('href'),'/client-intake-form/')
 assert.equal(intake('#booking').length,1)
+
+// Exercise the shipped form handler without contacting the mail service.
+const {runInNewContext}=await import('node:vm')
+for(const pathname of ['/','/contact/']){
+ const button={},output={replaceChildren(...nodes){this.textContent=nodes.map(n=>n.textContent).join(' ')}}
+ let reset=false,response
+ const form={querySelector:s=>s==='output'?output:button,reset(){reset=true}}
+ const stub={querySelectorAll:()=>[],addEventListener(){}}
+ const document={...stub,getElementById:()=>null,createElement:()=>({}),
+  querySelector:s=>s==='#lead'?form:s.startsWith('[')&&s!=='[data-search=site]'?null:stub}
+ runInNewContext(read('dist/client.js'),{document,location:{hostname:'www.keylawyer.com',pathname},
+  matchMedia:()=>({}),AbortSignal,FormData:class extends Map{constructor(){super()}},fetch:async()=>response})
+ for(const [status,data] of [[400,{}],[429,{}],[500,{}],[200,{preview:true}],[200,{reference:'KL-TEST'}]]){
+  response={status,ok:status===200,json:async()=>data}
+  await form.onsubmit({preventDefault(){}})
+  assert.equal(reset,!!data.reference)
+  assert.equal(output.textContent.includes('Thank you'),reset)
+  if(reset)assert.match(output.textContent,/Juzkiw Law Firm.*24 hours.*evidence.*questions.*KL-TEST/)
+ }
+}
